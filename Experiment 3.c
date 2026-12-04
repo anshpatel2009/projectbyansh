@@ -1,3 +1,7 @@
+//Name=Patel Anshkumar Sanjaykumar
+//Institute=DDU University
+//Roll NO=IT144
+//Batch=F3
 //WAP to determine whether input num. is odd or even. Display appropriate message.
 
 #include <stdio.h>
