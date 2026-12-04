@@ -1,3 +1,7 @@
+//Name=Patel Anshkumar Sanjaykumar
+//Institute=DDU University
+//Roll NO=IT144
+//Batch=F3
 //Swap/Exchange values of two integer variable using function. Use pointers.
 #include <stdio.h>
 void swap(int *a, int *b)
