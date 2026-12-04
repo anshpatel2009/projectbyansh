@@ -1,4 +1,7 @@
-//Overview of C and GCC
+//Name=Patel Anshkumar Sanjaykumar
+//Institute=DDU University
+//Roll NO=IT144
+//Batch=F3
 #include<stdio.h>
 int main()
 {
