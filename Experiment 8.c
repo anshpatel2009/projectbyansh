@@ -1,3 +1,7 @@
+//Name=Patel Anshkumar Sanjaykumar
+//Institute=DDU University
+//Roll NO=IT144
+//Batch=F3
 //Implement Exponent function using recursive logic.(exp(x,y)=x^y)
 #include <stdio.h>
 int exponent(int x, int y)
