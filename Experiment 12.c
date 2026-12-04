@@ -1,3 +1,7 @@
+//Name=Patel Anshkumar Sanjaykumar
+//Institute=DDU University
+//Roll NO=IT144
+//Batch=F3
 //Read input characters from user and write it to file. After that read the content of the same file and display on screen.
 #include <stdio.h>
 int main()
