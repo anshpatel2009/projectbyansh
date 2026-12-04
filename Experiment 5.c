@@ -1,3 +1,7 @@
+//Name=Patel Anshkumar Sanjaykumar
+//Institute=DDU University
+//Roll NO=IT144
+//Batch=F3
 //Find out sum and average of N numbers using arrays.
 #include<stdio.h>
 int main()
